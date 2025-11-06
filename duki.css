@@ -110,7 +110,7 @@ article, aside {
   border-radius: 0.5rem;
 }
 
-table, tr, th, td {
+table > tr, th, td {
   color: var(--blanco);
   border: 0.1rem solid var(--gris-transpa);
   border-radius: 0.5rem;
@@ -250,4 +250,5 @@ footer {
     height: 100%;
   }
 }
+
 
